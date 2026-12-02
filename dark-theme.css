@@ -44,3 +44,9 @@ h2 em,.hero h1 span{color:#e0be79}
 a:focus-visible,button:focus-visible{outline:3px solid #f3cd7e;outline-offset:4px}
 @media(max-width:700px){.bim-guide .level-list{grid-template-columns:1fr}.hero{background-position:65% center}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Compact, readable mistake-and-response rows. */
+.mistake-list{display:grid;gap:.8rem;margin:1.25rem 0}
+.mistake-list .group-action{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem}
+.mistake-list .group-action strong{margin:0}
+@media(max-width:700px){.mistake-list .group-action{grid-template-columns:1fr;gap:.4rem}}
