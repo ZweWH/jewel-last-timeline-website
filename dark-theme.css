@@ -50,3 +50,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #f3cd7e;outline-offset:4p
 .mistake-list .group-action{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem}
 .mistake-list .group-action strong{margin:0}
 @media(max-width:700px){.mistake-list .group-action{grid-template-columns:1fr;gap:.4rem}}
+
+/* Show each side of the shared mission illustration in its role panel. */
+.group-image-pair img:first-child{object-position:left center}
+.group-image-pair img:last-child{object-position:right center}
