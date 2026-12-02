@@ -1,6 +1,6 @@
 # Jewel: The Last Timeline website
 
-This website explains the proposed game to management. Ten students play five two-person missions, with one Director. Each mission has three rounds. Each player earns five jigsaw pieces: one in round 1, two in round 2 and two in round 3. A mission targets about 10 minutes, and 15 minutes at most; both timings need playtesting. The missions, game setup and ending are concepts under development.
+This website explains the proposed game to management. Ten students play five two-person missions, guided by NY, a character run by the game. Each mission has three rounds. Each player earns five jigsaw pieces: one in round 1, two in round 2 and two in round 3. A mission targets about 10 minutes, and 15 minutes at most; both timings need playtesting. The missions, game setup and ending are concepts under development.
 
 The static website is served from the repository root. Role identities are in `roles.js`. The paired missions are in `groups.js`: each has `mission`, `hook`, `challenge`, `story`, `goal`, `jobs`, `play`, `mistakes`, `lesson` and three `levels`. After editing the data or template, run `node build.mjs` to regenerate `index.html`, five mission pages and ten compatible role pages. Concept artwork details are in `ARTWORK.md`.
 
