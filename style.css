@@ -184,7 +184,7 @@ p { margin: 0 0 1em; }
 .footer .brand { color:white; text-decoration:none; }
 .footer .brand small { color:var(--gold); }
 .footer-inner > div:last-child { text-align:right; }
-.role-hero { align-items:end; padding:11rem 0 4rem; min-height:32rem; background:#123b34 var(--hero-image) center / cover no-repeat; }
+.role-hero { align-items:end; padding:11rem 0 4rem; min-height:32rem; background:#123b34 var(--hero-image) 55% center / cover no-repeat; }
 .role-hero::before { background:linear-gradient(90deg,rgba(2,20,19,.95),rgba(2,20,19,.68) 50%,rgba(2,20,19,.2)), linear-gradient(0deg,rgba(2,20,19,.8),transparent 65%); }
 .role-hero h1 { max-width:18ch; }
 .role-lead { max-width:42rem; margin-top:1.5rem; font-size:1.25rem; }
